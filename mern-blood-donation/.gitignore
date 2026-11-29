@@ -1,0 +1,14 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# NOTE: server/.env is intentionally NOT ignored here. It contains only
+# safe local-development defaults (no real secrets) so the project runs
+# out of the box. Never put a real Atlas URI or password in it.
