@@ -47,3 +47,4 @@ Each project folder has its own README with setup instructions. In general:
 cd <project>/server && npm install && npm run dev
 cd <project>/client && npm install && npm run dev
 ```
+| 2026-12-06 | ToolShed — Community Tool Library & Repair Café | `mern-tool-library/` | JWT auth with member/lender/repairer/admin roles, atomic borrow approval with race-tested single-winner claim, date-overlap 409s, transparent 0–100 trust score with factor breakdown, repairer match score, Repair Café booking, Socket.io live feed, blueprint workshop plan |
