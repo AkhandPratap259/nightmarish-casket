@@ -48,3 +48,4 @@ cd <project>/server && npm install && npm run dev
 cd <project>/client && npm install && npm run dev
 ```
 | 2026-12-06 | ToolShed — Community Tool Library & Repair Café | `mern-tool-library/` | JWT auth with member/lender/repairer/admin roles, atomic borrow approval with race-tested single-winner claim, date-overlap 409s, transparent 0–100 trust score with factor breakdown, repairer match score, Repair Café booking, Socket.io live feed, blueprint workshop plan |
+| 2026-12-07 | RallyPoint — Pickup Sports & Court Booking | `mern-rallypoint/` | JWT auth with player/organiser/admin roles, atomic slot booking with race-tested single-winner claim (partial unique index), cancel frees the slot, drag-and-throw team builder with inertia, transparent 0–100 team-balance score with factor breakdown, snake-draft squad split with fairness figure, Socket.io live feed, resizable-pane courts workspace |
