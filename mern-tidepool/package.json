@@ -1,0 +1,1 @@
+{"description":"Tidepool — Coastal Tide-Pool Safari & Marine Walk Booking","name":"tidepool","private":true,"scripts":{"build":"npm run build --prefix client","setup":"npm ci --prefix server && npm ci --prefix client","start":"node server/server.js"},"version":"1.0.0"}
