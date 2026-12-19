@@ -1,0 +1,11 @@
+{
+  "description": "Blockprint \u2014 Printmaking Studio Press Booking",
+  "name": "blockprint",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix client",
+    "setup": "npm ci --prefix server && npm ci --prefix client",
+    "start": "node server/server.js"
+  },
+  "version": "1.0.0"
+}
